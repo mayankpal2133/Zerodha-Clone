@@ -1,0 +1,137 @@
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
+
+.Topbar{
+  display: flex;
+  margin-left: -140px;
+  margin-top: 10px;
+}
+
+.sensex{
+  margin-left: 260px;
+}
+
+.topbarPara{
+  color: red;
+}
+
+.navbar{
+  display: flex;
+  text-decoration: none;
+  color: black;
+  margin-right: 4px;
+}
+
+.circleUserID{
+  border-radius: 50%;
+  height: 40px;
+  width: 40px;
+  background-color: yellow;
+
+}
+
+.simpleClass{
+  color: black;
+  display:flex;
+  margin-top: 10px;
+}
+
+.orangeClass{
+  color:orange;
+  display: flex;
+  margin-top: 10px;
+}
+
+.profit{
+  color: green !important;
+}
+
+.loss{
+  color: red !important;
+}
+
+
+.holdingsTable {
+  border-collapse: separate !important;
+  border-spacing: 25px 10px !important; /* 25px horizontal gap, 10px vertical */
+}
+
+th, td {
+  padding: 10px 20px !important; /* internal cell padding */
+}
+
+.down{
+  color: red;
+}
+
+.up{
+  color: green;
+}
+.hoverClass{
+    background-color: #cccccc; /* hover hone par halka grey background */
+      cursor: pointer;           /* cursor change */
+  transition: 0.3s ease;     /* smooth animation */
+
+}
+/* 
+.action{
+  position: absolute;
+    top: 0;
+    left: 0;
+    width: 2%;
+    height: 2%;
+    background: rgba(0,0,0,0.5);
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+} */
+
+.action {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  align-items: center;
+  justify-content: flex-end;
+  display: none;
+}
+
+.buyWindow{
+  width: 500px;
+  height: 250px;
+  border: 2px solid white;
+  padding: 16px;
+  margin: 20px auto;
+  background-color: white;
+  box-sizing: border-box;
+}
+
+.inSufficientBalanceBox{
+      width: 3in;
+    height: 3in;
+    background: linear-gradient(135deg, #ffffff, #e6f0ff);
+    border: 2px solid #2b6cff;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(43,108,255,0.15);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    color: #1a3170;
+    font-size: 1.1rem;
+    letter-spacing: 0.5px;
+    margin: auto;
+}
